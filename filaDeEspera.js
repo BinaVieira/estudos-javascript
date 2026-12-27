@@ -1,3 +1,6 @@
+/*Fila de espera com limite (while)
+Dado um array fila de nomes e uma capacidadeMaxima, simule o atendimento removendo pessoas da frente até esvaziar a fila ou atingir o limite de atendimentos do turno. Retorne quantos foram atendidos e quem sobrou.*/
+
 import readline from 'node:readline/promises';
 import { stdin, stdout } from 'node:process';
 
